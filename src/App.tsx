@@ -172,9 +172,6 @@ export function App() {
             <TitleFireworkIcon />
           </span>
         </h1>
-        <p className="subtitle">
-          Tap the sky or 2027 crest for fireworks &amp; hearts.
-        </p>
 
         <NewYearCrest
           isOpen={isOpen}
