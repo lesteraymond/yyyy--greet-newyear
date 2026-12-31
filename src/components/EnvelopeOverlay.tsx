@@ -187,20 +187,59 @@ export function EnvelopeOverlay({
             <div id="cardBody">
               <p>Hi Yanna,</p>
               <p>
-                Happy New Year! Welcome to 2027! Sana masaya at maganda ang
-                simula ng bagong taon mo.
+                happy new year! 2027 naaa! i hope masaya and maganda ang simula
+                ng new year mo.
               </p>
               <p>
-                Salamat sa lahat ng memories at moments natin nitong nakaraang
-                taon. Kahit ano man ang mangyari ngayong 2027, gusto kong
-                malaman mo na nandito lang ako palagi para sa&apos;yo&mdash;at
-                never mawawala yung feelings ko para sayo (AAAAAAAAAAACK).
+                naging part ka talaga ng 2026 ko kahit never tayo nag-usap
+                buong year, and sana (sure) maging part ka pa rin ng 2027,
+                2028, 2029 idk basta kung hanggang kelan.
+              </p>
+              <p>hindi talaga ako sanay magpogi typingnoh? huhu parang bata magtype e.</p>
+              <p>
+                mag 2 years na pala kitang crush.... and counting.
+                <br />
+                nahulog ako sa kanal nung 7 years old ako e.
               </p>
               <p>
-                Wishing you good health, peace of mind, and maraming-maraming
-                blessings ngayong taon. Deserve mo lahat ng magagandang bagay!
+                basta piliin mo ung mga sasamahan mo ha, wag ka basta basta
+                sasama kung kani-kanino, iwasan mo ung mga tao na negative lang
+                ung binibigay sayo.
               </p>
-              <p>Happy New Year ulit, Yanna!</p>
+              <p>ano pa ba wala na ata ayy hindi pa pala ako enrolled baka sa 4 na.</p>
+              <p>
+                wala na ata umm ayy eto baka isipin mo na nakikifan ako kila
+                olivia rodrigo and ariana grande kasi fan ka din nila ah (para
+                same eka) umm matagal na ako fan nila like kay ariana is since
+                2014 pa.
+              </p>
+              <p>
+                to be loved is to be seen daw eka kaya may mga bagay or tao na
+                everytime na nakikita or naririnig ko is ikaw agad naaalala ko
+                like salamin ni hanni pham same kasi kayo ng type pero di naman
+                fully same.
+              </p>
+              <p>
+                minsan natatakot ako na baka concept lang ng wedding ung gusto
+                ko like di ba may mga tao na nagsasabi na &quot;ayy gusto ko na
+                ikasal or ano kaya feeling ng ikasal?&quot; yan pero di ko naman
+                sinasabi na gusto ko na agad magpakasal sayo ha, tignan mo
+                napunta sa kasal ung letter.
+              </p>
+              <p>ang gulo ko talaga magtype kahit kelan haha</p>
+              <p>penge mango graham (kahit hindi tayo close)</p>
+              <p>nakakainis ung nagpapaingay ng motorcycle samin ang ingay sakit sa tenga.</p>
+              <p>kung saan saan na napunta letter ah.</p>
+              <p>
+                nawweirduhan ka ba sakin? or naccreepyhan? okay lang ba iask
+                sayo yun? alam ko naman boundaries ko, limits ko pati tama and
+                mali kaya never kita kinulit or ginulo.
+              </p>
+              <p>last na talaga.</p>
+              <p>
+                wishing you good health, peace of mind, and maraming-maraming
+                blessings ngayong taon.
+              </p>
               <p className="sign">
                 From,
                 <br />
